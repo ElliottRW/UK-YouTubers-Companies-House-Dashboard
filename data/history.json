@@ -2880,5 +2880,21 @@
         "prev_net_assets": 59198
       }
     ]
+  },
+  {
+    "run_at": "2026-11-29",
+    "changes": [
+      {
+        "slug": "angry-ginge",
+        "name": "Angry Ginge",
+        "group": "The Bov Boys",
+        "company_name": "ANGRYGINGE ENTERPRISES LTD",
+        "company_number": "13908395",
+        "filing_date": "2026-11-28",
+        "period_date": "28 February 2026",
+        "net_assets": 403793,
+        "prev_net_assets": 837369
+      }
+    ]
   }
 ]
