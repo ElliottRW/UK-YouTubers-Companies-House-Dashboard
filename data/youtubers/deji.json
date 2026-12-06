@@ -175,22 +175,38 @@
       "role": "director",
       "appointed_on": "2018-05-18",
       "balance_sheet": {
-        "date": "30 April 2025",
-        "year": 2025,
-        "prior_year": 2024,
+        "date": "30 April 2026",
+        "year": 2026,
+        "prior_year": 2025,
         "fixed_assets": 1473270,
-        "creditors": -10591,
-        "net_current_assets": 439380,
-        "net_assets": 1912650,
-        "total_equity": 1912650,
+        "creditors": -8411,
+        "net_current_assets": 421409,
+        "net_assets": 1894679,
+        "total_equity": 1894679,
         "fixed_assets_prior": 1473270,
-        "creditors_prior": -43567,
-        "net_current_assets_prior": 422258,
-        "net_assets_prior": 1895528,
-        "total_equity_prior": 1895528,
-        "_filing_date": "2025-08-07"
+        "creditors_prior": -10591,
+        "net_current_assets_prior": 439380,
+        "net_assets_prior": 1912650,
+        "total_equity_prior": 1912650,
+        "_filing_date": "2026-12-01"
       },
       "all_balance_sheets": [
+        {
+          "date": "30 April 2026",
+          "year": 2026,
+          "prior_year": 2025,
+          "fixed_assets": 1473270,
+          "creditors": -8411,
+          "net_current_assets": 421409,
+          "net_assets": 1894679,
+          "total_equity": 1894679,
+          "fixed_assets_prior": 1473270,
+          "creditors_prior": -10591,
+          "net_current_assets_prior": 439380,
+          "net_assets_prior": 1912650,
+          "total_equity_prior": 1912650,
+          "_filing_date": "2026-12-01"
+        },
         {
           "date": "30 April 2025",
           "year": 2025,
@@ -281,7 +297,7 @@
           "_filing_date": "2019-09-25"
         }
       ],
-      "filing_date": "2025-08-07",
+      "filing_date": "2026-12-01",
       "filing_description": "accounts-with-accounts-type-micro-entity"
     },
     {
@@ -291,22 +307,38 @@
       "role": "director",
       "appointed_on": "2013-03-28",
       "balance_sheet": {
-        "date": "30 April 2025",
-        "year": 2025,
-        "prior_year": 2024,
-        "fixed_assets": 26012,
-        "creditors": -43012,
-        "net_current_assets": 64585,
-        "net_assets": 90597,
-        "total_equity": 90597,
-        "fixed_assets_prior": 18004,
-        "creditors_prior": -87264,
-        "net_current_assets_prior": 185512,
-        "net_assets_prior": 203516,
-        "total_equity_prior": 203516,
-        "_filing_date": "2025-08-07"
+        "date": "30 April 2026",
+        "year": 2026,
+        "prior_year": 2025,
+        "fixed_assets": 49647,
+        "creditors": -63450,
+        "net_current_assets": -14788,
+        "net_assets": 34859,
+        "total_equity": 34859,
+        "fixed_assets_prior": 26012,
+        "creditors_prior": -43012,
+        "net_current_assets_prior": 64585,
+        "net_assets_prior": 90597,
+        "total_equity_prior": 90597,
+        "_filing_date": "2026-12-01"
       },
       "all_balance_sheets": [
+        {
+          "date": "30 April 2026",
+          "year": 2026,
+          "prior_year": 2025,
+          "fixed_assets": 49647,
+          "creditors": -63450,
+          "net_current_assets": -14788,
+          "net_assets": 34859,
+          "total_equity": 34859,
+          "fixed_assets_prior": 26012,
+          "creditors_prior": -43012,
+          "net_current_assets_prior": 64585,
+          "net_assets_prior": 90597,
+          "total_equity_prior": 90597,
+          "_filing_date": "2026-12-01"
+        },
         {
           "date": "30 April 2025",
           "year": 2025,
@@ -456,7 +488,7 @@
           "_filing_date": "2017-01-18"
         }
       ],
-      "filing_date": "2025-08-07",
+      "filing_date": "2026-12-01",
       "filing_description": "accounts-with-accounts-type-micro-entity"
     },
     {
@@ -813,6 +845,6 @@
     }
   ],
   "total_companies": 6,
-  "total_net_assets": 15631976,
-  "fetched_at": "29 Nov 2026 09:48 UTC"
+  "total_net_assets": 15558267,
+  "fetched_at": "06 Dec 2026 09:51 UTC"
 }

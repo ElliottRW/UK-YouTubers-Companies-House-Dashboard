@@ -2896,5 +2896,54 @@
         "prev_net_assets": 837369
       }
     ]
+  },
+  {
+    "run_at": "2026-12-06",
+    "changes": [
+      {
+        "slug": "miniminter",
+        "name": "Miniminter",
+        "group": "The Sidemen",
+        "company_name": "WHAT'S GOOD PODCAST LTD",
+        "company_number": "12482495",
+        "filing_date": "2026-11-30",
+        "period_date": "28 February 2026",
+        "net_assets": -14927,
+        "prev_net_assets": -661
+      },
+      {
+        "slug": "randolph",
+        "name": "Randolph",
+        "group": "Sidemen Orbit",
+        "company_name": "WHAT'S GOOD PODCAST LTD",
+        "company_number": "12482495",
+        "filing_date": "2026-11-30",
+        "period_date": "28 February 2026",
+        "net_assets": -14927,
+        "prev_net_assets": -661
+      },
+      {
+        "slug": "deji",
+        "name": "Deji",
+        "group": "Sidemen Orbit",
+        "company_name": "THE DREAMING WAVES HOLDINGS LIMITED",
+        "company_number": "11370590",
+        "filing_date": "2026-12-01",
+        "period_date": "30 April 2026",
+        "net_assets": 1894679,
+        "prev_net_assets": 1912650
+      },
+      {
+        "slug": "deji",
+        "name": "Deji",
+        "group": "Sidemen Orbit",
+        "company_name": "COMEDYSHORTSGAMER LIMITED",
+        "company_number": "08208163",
+        "filing_date": "2026-12-01",
+        "period_date": "30 April 2026",
+        "net_assets": 34859,
+        "prev_net_assets": 90597
+      }
+    ]
   }
 ]
