@@ -50,24 +50,6 @@
           "_filing_date": "2025-10-23"
         },
         {
-          "date": "31 March 2024",
-          "year": 2024,
-          "prior_year": 2023,
-          "fixed_assets": 2010750,
-          "debtors": 878807,
-          "creditors": -1392863,
-          "net_current_assets": 7409252,
-          "net_assets": 9736760,
-          "total_equity": 9736760,
-          "fixed_assets_prior": 2010750,
-          "debtors_prior": 878472,
-          "creditors_prior": -1371991,
-          "net_current_assets_prior": 4150548,
-          "net_assets_prior": 6540215,
-          "total_equity_prior": 6540215,
-          "_filing_date": "2025-03-31"
-        },
-        {
           "date": "31 March 2023",
           "year": 2023,
           "prior_year": 2022,
@@ -251,5 +233,5 @@
   ],
   "total_companies": 2,
   "total_net_assets": 5326318,
-  "fetched_at": "06 Dec 2026 09:52 UTC"
+  "fetched_at": "13 Dec 2026 15:27 UTC"
 }
