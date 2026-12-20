@@ -2945,5 +2945,65 @@
         "prev_net_assets": 90597
       }
     ]
+  },
+  {
+    "run_at": "2026-12-20",
+    "changes": [
+      {
+        "slug": "tbjzl",
+        "name": "TBJZL",
+        "group": "The Sidemen",
+        "company_name": "IBOT HOLDINGS LIMITED",
+        "company_number": "13897883",
+        "filing_date": "2026-12-18",
+        "period_date": "31 March 2026",
+        "net_assets": 8445862,
+        "prev_net_assets": 6813954
+      },
+      {
+        "slug": "tbjzl",
+        "name": "TBJZL",
+        "group": "The Sidemen",
+        "company_name": "IBOT ENTERTAINMENT LIMITED",
+        "company_number": "09308028",
+        "filing_date": "2026-12-18",
+        "period_date": "31 March 2026",
+        "net_assets": 244677,
+        "prev_net_assets": 241104
+      },
+      {
+        "slug": "calfreezy",
+        "name": "Calfreezy",
+        "group": "Sidemen Orbit",
+        "company_name": "COUPLE KEYS LIMITED",
+        "company_number": "13054703",
+        "filing_date": "2026-12-15",
+        "period_date": "31 March 2026",
+        "net_assets": -608164,
+        "prev_net_assets": 777745
+      },
+      {
+        "slug": "chrismd",
+        "name": "ChrisMD",
+        "group": "Sidemen Orbit",
+        "company_name": "CMD FILMS UK LIMITED",
+        "company_number": "13427413",
+        "filing_date": "2026-12-14",
+        "period_date": "31 May 2026",
+        "net_assets": 369595,
+        "prev_net_assets": 405948
+      },
+      {
+        "slug": "theburntchip",
+        "name": "TheBurntChip",
+        "group": "Sidemen Orbit",
+        "company_name": "COUPLE KEYS LIMITED",
+        "company_number": "13054703",
+        "filing_date": "2026-12-15",
+        "period_date": "31 March 2026",
+        "net_assets": -608164,
+        "prev_net_assets": 777745
+      }
+    ]
   }
 ]

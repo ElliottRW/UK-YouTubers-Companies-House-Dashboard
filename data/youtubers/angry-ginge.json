@@ -106,35 +106,35 @@
       "filing_description": "accounts-with-accounts-type-total-exemption-full"
     },
     {
-      "number": "16077338",
-      "name": "ONE OF THE PEOPLE LTD",
+      "number": "16628776",
+      "name": "BOV BOYS ENTERTAINMENT LTD",
       "status": "active",
       "role": "director",
-      "appointed_on": "2024-11-13",
+      "appointed_on": "2025-08-05",
       "balance_sheet": {
-        "date": "30 November 2025",
-        "year": 2025,
-        "prior_year": 2024,
-        "creditors": -8220,
-        "net_current_assets": 33636,
-        "net_assets": 33636,
-        "total_equity": 32436,
-        "_filing_date": "2026-07-13"
+        "date": "31 August 2026",
+        "year": 2026,
+        "prior_year": 2025,
+        "debtors": 24565,
+        "creditors": -53647,
+        "net_current_assets": 159633,
+        "net_assets": 186687,
+        "_filing_date": "2026-12-14"
       },
       "all_balance_sheets": [
         {
-          "date": "30 November 2025",
-          "year": 2025,
-          "prior_year": 2024,
-          "creditors": -8220,
-          "net_current_assets": 33636,
-          "net_assets": 33636,
-          "total_equity": 32436,
-          "_filing_date": "2026-07-13"
+          "date": "31 August 2026",
+          "year": 2026,
+          "prior_year": 2025,
+          "debtors": 24565,
+          "creditors": -53647,
+          "net_current_assets": 159633,
+          "net_assets": 186687,
+          "_filing_date": "2026-12-14"
         }
       ],
-      "filing_date": "2026-07-13",
-      "filing_description": "accounts-with-accounts-type-micro-entity"
+      "filing_date": "2026-12-14",
+      "filing_description": "accounts-with-accounts-type-total-exemption-full"
     },
     {
       "number": "17416551",
@@ -142,17 +142,6 @@
       "status": "active",
       "role": "director",
       "appointed_on": "2026-10-15",
-      "balance_sheet": null,
-      "all_balance_sheets": [],
-      "filing_date": null,
-      "filing_description": null
-    },
-    {
-      "number": "16628776",
-      "name": "BOV BOYS ENTERTAINMENT LTD",
-      "status": "active",
-      "role": "director",
-      "appointed_on": "2025-08-05",
       "balance_sheet": null,
       "all_balance_sheets": [],
       "filing_date": null,
@@ -168,9 +157,20 @@
       "all_balance_sheets": [],
       "filing_date": null,
       "filing_description": null
+    },
+    {
+      "number": "16077338",
+      "name": "ONE OF THE PEOPLE LTD",
+      "status": "active",
+      "role": "director",
+      "appointed_on": "2024-11-13",
+      "balance_sheet": null,
+      "all_balance_sheets": [],
+      "filing_date": "2026-07-13",
+      "filing_description": "accounts-with-accounts-type-micro-entity"
     }
   ],
   "total_companies": 6,
-  "total_net_assets": 1897754,
-  "fetched_at": "13 Dec 2026 15:28 UTC"
+  "total_net_assets": 2050805,
+  "fetched_at": "20 Dec 2026 07:36 UTC"
 }

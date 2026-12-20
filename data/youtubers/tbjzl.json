@@ -13,22 +13,38 @@
       "role": "director",
       "appointed_on": "2022-02-07",
       "balance_sheet": {
-        "date": "31 March 2025",
-        "year": 2025,
-        "prior_year": 2024,
-        "fixed_assets": 45,
-        "creditors": -450268,
-        "net_current_assets": 6813909,
-        "net_assets": 6813954,
-        "total_equity": 6813954,
+        "date": "31 March 2026",
+        "year": 2026,
+        "prior_year": 2025,
+        "fixed_assets": 100045,
+        "creditors": -220317,
+        "net_current_assets": 8345817,
+        "net_assets": 8445862,
+        "total_equity": 8445862,
         "fixed_assets_prior": 45,
-        "creditors_prior": -536428,
-        "net_current_assets_prior": 4843725,
-        "net_assets_prior": 4843770,
-        "total_equity_prior": 4843770,
-        "_filing_date": "2025-12-31"
+        "creditors_prior": -450268,
+        "net_current_assets_prior": 6813909,
+        "net_assets_prior": 6813954,
+        "total_equity_prior": 6813954,
+        "_filing_date": "2026-12-18"
       },
       "all_balance_sheets": [
+        {
+          "date": "31 March 2026",
+          "year": 2026,
+          "prior_year": 2025,
+          "fixed_assets": 100045,
+          "creditors": -220317,
+          "net_current_assets": 8345817,
+          "net_assets": 8445862,
+          "total_equity": 8445862,
+          "fixed_assets_prior": 45,
+          "creditors_prior": -450268,
+          "net_current_assets_prior": 6813909,
+          "net_assets_prior": 6813954,
+          "total_equity_prior": 6813954,
+          "_filing_date": "2026-12-18"
+        },
         {
           "date": "31 March 2025",
           "year": 2025,
@@ -75,7 +91,7 @@
           "_filing_date": "2023-11-07"
         }
       ],
-      "filing_date": "2025-12-31",
+      "filing_date": "2026-12-18",
       "filing_description": "accounts-with-accounts-type-micro-entity"
     },
     {
@@ -309,22 +325,38 @@
       "role": "director",
       "appointed_on": "2014-11-12",
       "balance_sheet": {
-        "date": "31 March 2025",
-        "year": 2025,
-        "prior_year": 2024,
-        "debtors": 284806,
-        "creditors": -1922607,
-        "net_current_assets": 177159,
-        "net_assets": 241104,
-        "total_equity": 234204,
-        "debtors_prior": 190934,
-        "creditors_prior": -1974618,
-        "net_current_assets_prior": 280738,
-        "net_assets_prior": 358197,
-        "total_equity_prior": 349897,
-        "_filing_date": "2025-12-31"
+        "date": "31 March 2026",
+        "year": 2026,
+        "prior_year": 2025,
+        "debtors": 429188,
+        "creditors": -1637466,
+        "net_current_assets": 68533,
+        "net_assets": 244677,
+        "total_equity": 216077,
+        "debtors_prior": 284806,
+        "creditors_prior": -1922607,
+        "net_current_assets_prior": 177159,
+        "net_assets_prior": 241104,
+        "total_equity_prior": 234204,
+        "_filing_date": "2026-12-18"
       },
       "all_balance_sheets": [
+        {
+          "date": "31 March 2026",
+          "year": 2026,
+          "prior_year": 2025,
+          "debtors": 429188,
+          "creditors": -1637466,
+          "net_current_assets": 68533,
+          "net_assets": 244677,
+          "total_equity": 216077,
+          "debtors_prior": 284806,
+          "creditors_prior": -1922607,
+          "net_current_assets_prior": 177159,
+          "net_assets_prior": 241104,
+          "total_equity_prior": 234204,
+          "_filing_date": "2026-12-18"
+        },
         {
           "date": "31 March 2025",
           "year": 2025,
@@ -492,7 +524,7 @@
           "_filing_date": "2016-08-12"
         }
       ],
-      "filing_date": "2025-12-31",
+      "filing_date": "2026-12-18",
       "filing_description": "accounts-with-accounts-type-total-exemption-full"
     },
     {
@@ -1056,6 +1088,6 @@
     }
   ],
   "total_companies": 13,
-  "total_net_assets": 9419952,
-  "fetched_at": "13 Dec 2026 15:22 UTC"
+  "total_net_assets": 11055433,
+  "fetched_at": "20 Dec 2026 07:30 UTC"
 }
