@@ -13,22 +13,38 @@
       "role": "director",
       "appointed_on": "2022-02-08",
       "balance_sheet": {
-        "date": "31 March 2025",
-        "year": 2025,
-        "prior_year": 2024,
-        "fixed_assets": 81190,
-        "creditors": -161851,
-        "net_current_assets": 536207,
-        "net_assets": 617397,
-        "total_equity": 617397,
-        "fixed_assets_prior": 102907,
-        "creditors_prior": -130900,
-        "net_current_assets_prior": 450274,
-        "net_assets_prior": 553181,
-        "total_equity_prior": 553181,
-        "_filing_date": "2025-12-31"
+        "date": "31 March 2026",
+        "year": 2026,
+        "prior_year": 2025,
+        "fixed_assets": 71304,
+        "creditors": -307777,
+        "net_current_assets": 587210,
+        "net_assets": 658514,
+        "total_equity": 658514,
+        "fixed_assets_prior": 81190,
+        "creditors_prior": -161851,
+        "net_current_assets_prior": 536207,
+        "net_assets_prior": 617397,
+        "total_equity_prior": 617397,
+        "_filing_date": "2026-12-23"
       },
       "all_balance_sheets": [
+        {
+          "date": "31 March 2026",
+          "year": 2026,
+          "prior_year": 2025,
+          "fixed_assets": 71304,
+          "creditors": -307777,
+          "net_current_assets": 587210,
+          "net_assets": 658514,
+          "total_equity": 658514,
+          "fixed_assets_prior": 81190,
+          "creditors_prior": -161851,
+          "net_current_assets_prior": 536207,
+          "net_assets_prior": 617397,
+          "total_equity_prior": 617397,
+          "_filing_date": "2026-12-23"
+        },
         {
           "date": "31 March 2025",
           "year": 2025,
@@ -57,7 +73,7 @@
           "_filing_date": "2023-08-01"
         }
       ],
-      "filing_date": "2025-12-31",
+      "filing_date": "2026-12-23",
       "filing_description": "accounts-with-accounts-type-micro-entity"
     },
     {
@@ -175,6 +191,6 @@
     }
   ],
   "total_companies": 3,
-  "total_net_assets": 614822,
-  "fetched_at": "20 Dec 2026 07:35 UTC"
+  "total_net_assets": 655939,
+  "fetched_at": "27 Dec 2026 08:08 UTC"
 }

@@ -3005,5 +3005,32 @@
         "prev_net_assets": 777745
       }
     ]
+  },
+  {
+    "run_at": "2026-12-27",
+    "changes": [
+      {
+        "slug": "reev",
+        "name": "Reev",
+        "group": "Sidemen Orbit",
+        "company_name": "REEV PRODUCTIONS LIMITED",
+        "company_number": "10108561",
+        "filing_date": "2026-12-23",
+        "period_date": "31 March 2026",
+        "net_assets": 273124,
+        "prev_net_assets": 220863
+      },
+      {
+        "slug": "jack-joseph",
+        "name": "Jack Joseph",
+        "group": "Other UK YouTubers",
+        "company_name": "JACK JOSEPH LIMITED",
+        "company_number": "13900765",
+        "filing_date": "2026-12-23",
+        "period_date": "31 March 2026",
+        "net_assets": 658514,
+        "prev_net_assets": 617397
+      }
+    ]
   }
 ]

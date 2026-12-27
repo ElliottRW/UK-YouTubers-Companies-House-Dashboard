@@ -222,20 +222,6 @@
           "_filing_date": "2021-12-14"
         },
         {
-          "date": "31 March 2020",
-          "year": 2020,
-          "prior_year": 2019,
-          "fixed_assets": 344258,
-          "creditors": -340552,
-          "net_current_assets": 26617,
-          "net_assets": 370875,
-          "total_equity": 5035,
-          "net_current_assets_prior": 200,
-          "net_assets_prior": 200,
-          "total_equity_prior": 200,
-          "_filing_date": "2021-02-12"
-        },
-        {
           "date": "31 March 2019",
           "year": 2019,
           "prior_year": 2018,
@@ -251,5 +237,5 @@
   ],
   "total_companies": 2,
   "total_net_assets": 5326318,
-  "fetched_at": "20 Dec 2026 07:34 UTC"
+  "fetched_at": "27 Dec 2026 08:08 UTC"
 }
